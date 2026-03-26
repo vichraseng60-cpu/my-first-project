@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Now | McDonald's Redesign</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="order-page-bg">
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html"><img src="img/logo (1).png" alt="McDonald's"></a>
+            </div>
+            <a href="menu.html" class="back-link">← Back to Menu</a>
+        </div>
+    </nav>
+
+    <div class="order-wrapper">
+        <div class="container order-grid">
+            
+            <div class="fulfillment-options">
+                <h1>How would you like <br>your <span class="highlight">McD's?</span></h1>
+                <p class="subtitle">Select a method to start your fresh order.</p>
+
+                <div class="method-cards">
+                    <div class="method-card active">
+                        <div class="method-icon">🚗</div>
+                        <div class="method-text">
+                            <h3>McDelivery®</h3>
+                            <p>Delivered straight to your door.</p>
+                        </div>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-icon">🛍️</div>
+                        <div class="method-text">
+                            <h3>Pickup</h3>
+                            <p>Mobile Order & Pay at the restaurant.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="location-search">
+                    <input type="text" placeholder="Enter your delivery address or zip code...">
+                    <button class="btn-primary">Find Restaurants</button>
+                </div>
+            </div>
+
+            <div class="order-summary">
+                <div class="summary-box">
+                    <h3>Your Order</h3>
+                    <div class="summary-items">
+                        <div class="summary-item">
+                            <img src="img/LeftRail_BurgersPCP_160x160_menu-category.avif" alt="Item">
+                            <div class="item-details">
+                                <strong>Big Mac® Meal</strong>
+                                <span>Large, Coca-Cola</span>
+                            </div>
+                            <span class="item-price">$9.89</span>
+                        </div>
+                    </div>
+
+                    <div class="totals">
+                        <div class="total-row"><span>Subtotal</span><span>$9.89</span></div>
+                        <div class="total-row"><span>Tax</span><span>$0.80</span></div>
+                        <div class="total-row final"><span>Total</span><span>$10.69</span></div>
+                    </div>
+
+                    <button class="btn-checkout" disabled>Complete Order</button>
+                    <p class="disclaimer">Select a location to enable checkout.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
